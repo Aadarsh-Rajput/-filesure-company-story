@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tarangini Packaging — A Company's Story | FileSure</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#f6f7f9;color:#17202a;line-height:1.55}
+header{background:#102a43;color:#fff;padding:28px 20px}.wrap{max-width:1040px;margin:auto;padding:0 18px}
+.brand{font-weight:800;letter-spacing:.2px}.brand span{color:#7dd3fc}h1{font-size:clamp(28px,5vw,44px);line-height:1.08;margin:18px 0 8px}.sub{color:#dbeafe;max-width:760px}
+main{padding:24px 0 44px}.card{background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:20px;margin:16px 0;box-shadow:0 4px 18px rgba(16,42,67,.06)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.kpi{background:#eef6ff;border-radius:12px;padding:14px}.kpi b{font-size:22px;display:block}.kpi small{color:#52606d}
+h2{font-size:22px;margin:0 0 10px}h3{margin:0 0 6px}.muted{color:#627d98}.good{color:#067647}.bad{color:#b42318}.warn{background:#fff7e6;border-color:#fedf89}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:10px 8px;border-bottom:1px solid #eaecf0;text-align:left}th{color:#52606d}
+.bar-row{display:grid;grid-template-columns:74px 1fr 92px;gap:10px;align-items:center;margin:9px 0;font-size:13px}.track{height:16px;background:#eaecf0;border-radius:99px;overflow:hidden}.fill{height:100%;background:#147d9f;border-radius:99px}.fill.loss{background:#d92d20}.fill.missing{background:repeating-linear-gradient(45deg,#d0d5dd,#d0d5dd 6px,#f2f4f7 6px,#f2f4f7 12px)}
+.timeline{border-left:3px solid #bfd9e8;margin-left:8px;padding-left:18px}.event{position:relative;margin:16px 0}.event:before{content:"";position:absolute;left:-25px;top:7px;width:11px;height:11px;background:#147d9f;border-radius:50%}.date{font-size:12px;color:#627d98;font-weight:700;text-transform:uppercase}
+ul{padding-left:20px}footer{color:#627d98;font-size:13px;padding:20px}
+@media(max-width:760px){.grid{grid-template-columns:1fr 1fr}.bar-row{grid-template-columns:62px 1fr 78px}table{font-size:12px}th,td{padding:8px 4px}}
+</style></head><body>
+<header><div class="wrap"><div class="brand">File<span>Sure</span></div><h1>Tarangini Packaging Private Limited</h1><p class="sub">A company's story in one minute: from a ₹1 lakh start in 2016 to ₹11.25 crore revenue in 2024–25, with one loss year, one missing year and a few filing problems cleaned openly.</p></div></header>
+<main class="wrap">
+<section class="card"><h2>The story in 30 seconds</h2><p>Tarangini started in July 2016 with directors <b>Meera Joshi</b> and <b>Arvind Rao</b> and ₹1,00,000 capital. It lost money in year one, became profitable in 2017–18, raised ₹45 lakh in February 2019 and took a ₹1.2 crore bank loan in January 2020. Revenue fell and it made a loss in 2019–20. After a missing 2020–21 accounts year and a director change, it recovered strongly: revenue rose from ₹4.13 crore in 2021–22 to <b>₹11.25 crore in 2024–25</b>, with profit of <b>₹1.02 crore</b>.</p>
+<div class="grid"><div class="kpi"><small>Started</small><b>2016</b><small>₹1 lakh capital</small></div><div class="kpi"><small>Latest revenue</small><b>₹11.25 cr</b><small>2024–25</small></div><div class="kpi"><small>Latest profit</small><b>₹1.02 cr</b><small>9.1% margin</small></div><div class="kpi"><small>Shareholders</small><b>5</b><small>2022–23 return</small></div></div></section>
+
+<section class="card"><h2>Revenue and profit, year by year</h2><p class="muted">All figures converted to ₹ crore. 2023–24 is shown as ₹8.91 crore because the file labels it “lakhs” but the scale clearly fits crores; see data problems below.</p><div id="chart"></div>
+<table><thead><tr><th>Year</th><th>Revenue</th><th>Profit</th><th>Margin</th><th>What it means</th></tr></thead><tbody id="rows"></tbody></table></section>
+
+<section class="card"><h2>What happened</h2><div class="timeline" id="timeline"></div></section>
+
+<section class="card warn"><h2>Problems hidden in the data — and how I handled them</h2><ul>
+<li><b>Mixed units:</b> rupees, lakhs and crores were mixed. I converted everything to ₹ crore before comparing.</li>
+<li><b>Duplicate filing:</b> 2018–19 accounts appeared twice with same id S1081 and two date formats. I counted it once.</li>
+<li><b>Revised accounts:</b> 2021–22 was revised from ₹4.029 cr revenue / ₹31.5 lakh profit to ₹4.129 cr / ₹29.8 lakh. I used the revised filing.</li>
+<li><b>Missing year:</b> no 2020–21 accounts were provided. I show it as “not provided”, not zero.</li>
+<li><b>Loan date problem:</b> ₹1.2 crore loan was registered on 20 Jan 2020, but “loan repaid” is dated 30 Jun 2019, before the loan. I flag it as inconsistent and do not claim the loan was repaid.</li>
+<li><b>2023–24 unit problem:</b> revenue 8.91 labelled lakhs would mean a collapse to ₹8.91 lakh between ₹6.38 cr and ₹11.25 cr. The scale fits crores, so I show ₹8.91 cr and clearly mark the correction.</li>
+<li><b>Order problem:</b> filings were not fully chronological, so I sorted events by date/year.</li>
+</ul></section>
+
+<section class="card"><h2>Reader's takeaway</h2><p>The company looks like a growing business that survived an early loss and a difficult 2019–20. The strongest signal is steady revenue and profit growth from 2021–22 to 2024–25. The caution is record quality: one missing accounts year, one revised year and one impossible loan-repayment date should be checked before lending or investing.</p><p class="muted">Source: fictional filings JSON provided for the FileSure AI Builder project. This company and every figure are made up.</p></section>
+</main><footer class="wrap">Built for FileSure AI Builder Internship project by Aadarsh Rajput.</footer>
+<script>
+const data=[
+{y:'2016–17',r:.184,p:-.031,note:'First year, loss'},
+{y:'2017–18',r:.964,p:.041,note:'First profit'},
+{y:'2018–19',r:2.147,p:.182,note:'Strong growth'},
+{y:'2019–20',r:1.983,p:-.226,note:'Revenue fell, loss'},
+{y:'2020–21',r:null,p:null,note:'Accounts not provided'},
+{y:'2021–22',r:4.129,p:.298,note:'Recovery, revised filing used'},
+{y:'2022–23',r:6.38,p:.54,note:'Growth continued'},
+{y:'2023–24',r:8.91,p:.77,note:'Unit corrected to crore'},
+{y:'2024–25',r:11.246,p:1.023,note:'Best year in data'}];
+const max=11.246;
+document.getElementById('chart').innerHTML=data.map(d=>`<div class="bar-row"><span>${d.y}</span><div class="track"><div class="fill ${d.r===null?'missing':''}" style="width:${d.r===null?100:d.r/max*100}%"></div></div><b>${d.r===null?'Missing':'₹'+d.r.toFixed(2)+' cr'}</b></div>`).join('');
+document.getElementById('rows').innerHTML=data.map(d=>`<tr><td>${d.y}</td><td>${d.r===null?'—':'₹'+d.r.toFixed(3)+' cr'}</td><td class="${d.p<0?'bad':'good'}">${d.p===null?'—':(d.p<0?'−':'')+'₹'+Math.abs(d.p).toFixed(3)+' cr'}</td><td>${d.r?((d.p/d.r*100).toFixed(1)+'%'):'—'}</td><td>${d.note}</td></tr>`).join('');
+const events=[
+['11 Jul 2016','Company started','Meera Joshi and Arvind Rao were directors. Capital was ₹1,00,000.'],
+['2016–17','First year loss','Revenue ₹18.4 lakh, loss ₹3.1 lakh.'],
+['2017–18','Turned profitable','Revenue jumped to ₹96.4 lakh and profit was ₹4.1 lakh.'],
+['15 Feb 2019','Raised money','15,000 shares allotted, ₹45 lakh raised.'],
+['2018–19','Crossed ₹2 crore revenue','Revenue ₹2.147 crore, profit ₹18.2 lakh. Duplicate filing counted once.'],
+['20 Jan 2020','Bank loan registered','₹1.2 crore loan from Sample Bank.'],
+['2019–20','Difficult year','Revenue fell to ₹1.983 crore and loss was ₹22.6 lakh.'],
+['2 Dec 2020','Director change','Arvind Rao left and Farah Khan joined on the same day.'],
+['2020–21','Missing accounts','No accounts filing was provided for this year.'],
+['2021–22','Recovery','Revised revenue ₹4.129 crore, profit ₹29.8 lakh.'],
+['2022–23','Shareholders increased','Annual return showed 5 shareholders. Revenue reached ₹6.38 crore.'],
+['2024–25','Strongest year','Revenue ₹11.246 crore and profit ₹1.023 crore.']];
+document.getElementById('timeline').innerHTML=events.map(e=>`<div class="event"><div class="date">${e[0]}</div><h3>${e[1]}</h3><p>${e[2]}</p></div>`).join('');
+</script></body></html>

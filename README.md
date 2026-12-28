@@ -1,4 +1,13 @@
-# Tarangini Packaging — A Company's Story
+<div align="center">
+
+<img src="./banner.svg" width="100%" alt="A Company's Story" />
+
+<br />
+
+<img src="https://img.shields.io/badge/HTML-0e75b6?style=for-the-badge" alt="HTML" /> <img src="https://img.shields.io/badge/CSS-0e75b6?style=for-the-badge" alt="CSS" /> <img src="https://img.shields.io/badge/JavaScript-0e75b6?style=for-the-badge" alt="JavaScript" /> <img src="https://img.shields.io/badge/Data%20Visualization-0e75b6?style=for-the-badge" alt="Data Visualization" />
+<img src="https://img.shields.io/badge/License-MIT-e8830c?style=for-the-badge" alt="MIT License" />
+
+</div>
 
 FileSure AI Builder Internship project by Aadarsh Rajput.
 
